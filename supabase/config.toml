@@ -1,0 +1,4 @@
+project_id = "zjfubnhnoyyssxbcsodv"
+
+[functions.analyze-code]
+verify_jwt = true
